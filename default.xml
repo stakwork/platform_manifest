@@ -1080,6 +1080,6 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk"/>
   </project>
   <project path="vendor/adevtool" name="adevtool" remote="grapheneos"/>
-  <project path="vendor/peel" name="vendor_peel" remote="stakwork" revision="9f0faebca0ec12f05ada0f87d41e627361803a52" upstream="refs/heads/17"/>
+  <project path="vendor/peel" name="vendor_peel" remote="stakwork" revision="41b9078882504790013bc25915e10e2df8361ca5" upstream="refs/heads/17"/>
   <project path="vendor/state" name="vendor_state" remote="grapheneos" clone-depth="1"/>
 </manifest>
