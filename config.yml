@@ -1,5 +1,5 @@
-aosp_revision: android-17.0.0_r1
-revision: refs/heads/17
+aosp_revision: android-17.0.0_r2
+revision: refs/heads/17-qpr2
 additional_remotes:
   - name: grapheneos
     fetch: https://github.com/GrapheneOS/
@@ -42,6 +42,9 @@ additional_projects:
     clone_depth: 1
   - path: device/google/shusky-kernels/6.1
     name: device_google_shusky-kernels_6.1
+    clone_depth: 1
+  - path: device/google/spacecraft-kernels/6.18
+    name: device_google_spacecraft-kernels_6.18
     clone_depth: 1
   - path: device/google/stallion-kernels/6.1
     name: device_google_stallion-kernels_6.1
@@ -146,12 +149,10 @@ additional_projects:
     clone_depth: 1
 additional_non_manifest_repos:
   - kernel_common-6.1
-  - kernel_common-6.6
-  - kernel_common-6.12
   - kernel_common-6.18
   - kernel_manifest-6.18
   - kernel_pixel_6.1
-  - kernel_pixel_6.6
+  - kernel_pixel_6.18_muzel
   - platform_manifest
 forked_aosp_repos:
   grapheneos:
@@ -165,49 +166,33 @@ forked_aosp_repos:
     - platform/build/soong
     - platform/cts
     - platform/development
-    - platform/external/aac
     - platform/external/avb
     - platform/external/cldr
     - platform/external/conscrypt
-    - platform/external/exfatprogs
-    - platform/external/freetype
-    - platform/external/hplip
     - platform/external/icu
-    - platform/external/libcupsfilters
-    - platform/external/libhevc
-    - platform/external/libjxl
-    - platform/external/libopenapv
+    - platform/external/libgav1
     - platform/external/libpng
-    - platform/external/mesa3d
     - platform/external/protobuf
     - platform/external/rust/android-crates-io
     - platform/external/selinux
-    - platform/external/tremolo
-    - platform/external/wpa_supplicant_8
     - platform/frameworks/av
-    - platform/frameworks/hardware/interfaces
     - platform/frameworks/libs/systemui
     - platform/frameworks/native
     - platform/frameworks/opt/net/wifi
     - platform/frameworks/opt/telephony
     - platform/hardware/interfaces
-    - platform/hardware/st/nfc
     - platform/libcore
     - platform/packages/apps/Calendar
-    - platform/packages/apps/Car/Settings
     - platform/packages/apps/CellBroadcastReceiver
     - platform/packages/apps/Contacts
-    - platform/packages/apps/ContactsPicker
     - platform/packages/apps/Dialer
     - platform/packages/apps/DocumentsUI
     - platform/packages/apps/EmergencyInfo
     - platform/packages/apps/Gallery2
     - platform/packages/apps/Launcher3
-    - platform/packages/apps/ManagedProvisioning
     - platform/packages/apps/SettingsIntelligence
     - platform/packages/apps/StorageManager
     - platform/packages/apps/ThemePicker
-    - platform/packages/apps/TvSettings
     - platform/packages/apps/WallpaperPicker2
     - platform/packages/inputmethods/LatinIME
     - platform/packages/modules/adb
@@ -218,14 +203,10 @@ forked_aosp_repos:
     - platform/packages/modules/Connectivity
     - platform/packages/modules/DnsResolver
     - platform/packages/modules/HealthFitness
-    - platform/packages/modules/IntentResolver
     - platform/packages/modules/NetworkStack
-    - platform/packages/modules/NeuralNetworks
     - platform/packages/modules/Nfc
-    - platform/packages/modules/Profiling
     - platform/packages/modules/RemoteKeyProvisioning
     - platform/packages/modules/StatsD
-    - platform/packages/modules/Telephony
     - platform/packages/modules/Uwb
     - platform/packages/modules/Virtualization
     - platform/packages/modules/Wifi
@@ -233,16 +214,11 @@ forked_aosp_repos:
     - platform/packages/providers/DownloadProvider
     - platform/packages/providers/MediaProvider
     - platform/packages/providers/TelephonyProvider
-    - platform/packages/services/BuiltInPrintService
-    - platform/packages/services/Iwlan
     - platform/packages/services/Mms
     - platform/packages/services/Telecomm
     - platform/packages/services/Telephony
     - platform/system/ca-certificates
     - platform/system/extras
-    - platform/system/fs/fs_mgr
-    - platform/system/libfmq
-    - platform/system/libufdt
     - platform/system/logging
     - platform/system/netd
     - platform/system/timezone
@@ -252,7 +228,6 @@ forked_aosp_repos:
     - platform/system/zygote
     - platform/tools/apksig
     - platform/tools/metalava
-    - trusty/lib
   stakwork:
     - platform/build
     - platform/frameworks/base
@@ -280,7 +255,6 @@ removed_aosp_repos:
   - device/google/atv
   - device/google/common/etm
   - device/google/contexthub
-  - device/google/laguna-kernels/6.6
   - device/google/trout
   - kernel/prebuilts/6.18/arm64
   - kernel/prebuilts/6.18/x86-64
