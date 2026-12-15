@@ -1084,7 +1084,7 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk"/>
   </project>
   <project name="vendor_state" path="vendor/state" remote="grapheneos" revision="79d8e7c5a548aaa6589332462a1b8722da2f85ea" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" clone-depth="1"/>
-  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="272c00f2d2804f7538b60c0293037b9bcecf85f4" upstream="refs/heads/17"/>
+  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="e80e91f94a5d11b29b17992c47c53d918692396d" upstream="refs/heads/17"/>
   
   <superproject name="platform/superproject" revision="android-17.0.0_r2"/>
   
