@@ -1039,7 +1039,7 @@
   <project name="platform_system_extras" path="system/extras" remote="grapheneos" revision="0c176421fbe712ee465e8f674525eb9cf052b462" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_logging" path="system/logging" remote="grapheneos" revision="99e9c1d195cd31ab57b19a171956250d4ff0fd1b" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_netd" path="system/netd" remote="grapheneos" revision="5102d8cffec18650a620fd324ba1996ba0ca491c" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
-  <project name="platform_system_sepolicy" path="system/sepolicy" remote="stakwork" revision="refs/tags/2026121000" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
+  <project name="platform_system_sepolicy" path="system/sepolicy" remote="stakwork" revision="c744bc2889ab1dc39f06cffccaed24ad184d241e" upstream="refs/heads/17" dest-branch="refs/heads/17" groups="pdk"/>
   <project name="platform_system_timezone" path="system/timezone" remote="grapheneos" revision="cfb684983e7b25a02f010571f9525dfd7134baf4" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_tools_aidl" path="system/tools/aidl" remote="grapheneos" revision="29851c32c80c92d9aa3285fbde04e927749230b7" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_update_engine" path="system/update_engine" remote="grapheneos" revision="add1da47c5d14686d90a5576382ddfaf54289c40" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
@@ -1084,7 +1084,7 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk"/>
   </project>
   <project name="vendor_state" path="vendor/state" remote="grapheneos" revision="79d8e7c5a548aaa6589332462a1b8722da2f85ea" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" clone-depth="1"/>
-  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="2849ba81821101d0be5a5ecceb922cb88fa59308" upstream="refs/heads/17"/>
+  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="27c110bda34ff2d97db7f8426e045b540d6db230" upstream="refs/heads/17"/>
   
   <superproject name="platform/superproject" revision="android-17.0.0_r2"/>
   
