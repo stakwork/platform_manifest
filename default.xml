@@ -999,7 +999,7 @@
   <project name="platform_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" remote="grapheneos" revision="15cd49cc3c6ee83329b4f76ac5b261f201eaf7bc" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000"/>
   <project name="platform_packages_apps_Gallery2" path="packages/apps/Gallery2" remote="grapheneos" revision="f5518d09c6e6953eaba6d0c7c23d5a2d766b6525" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_GmsCompat" path="packages/apps/GmsCompat" remote="grapheneos" revision="1e9a6448477e0b2ec4462fe3f96138bb4d94a85c" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
-  <project name="platform_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="grapheneos" revision="e3be6e904c587478030223d378af71462b85306b" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
+  <project name="platform_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="stakwork" revision="d649ad7c5886cfce5951e00d13f1d05f9777c348" upstream="refs/heads/17-qpr2" dest-branch="refs/heads/17-qpr2" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
   <project name="platform_packages_apps_LogViewer" path="packages/apps/LogViewer" remote="grapheneos" revision="75333e999c96d79c5b679660cd7547628d95af4d" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_NetworkLocation" path="packages/apps/NetworkLocation" remote="grapheneos" revision="894f4083b3b28b132e323bc6121479313b7ab35f" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_Seedvault" path="packages/apps/Seedvault" remote="grapheneos" revision="ab8bf964439d42e1dcb3fd0179158cbc25681969" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000"/>
@@ -1084,7 +1084,7 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk"/>
   </project>
   <project name="vendor_state" path="vendor/state" remote="grapheneos" revision="79d8e7c5a548aaa6589332462a1b8722da2f85ea" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" clone-depth="1"/>
-  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="27c110bda34ff2d97db7f8426e045b540d6db230" upstream="refs/heads/17"/>
+  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="8aaed6b23098228f8d9a5381762c32fe26276ab8" upstream="refs/heads/17"/>
   
   <superproject name="platform/superproject" revision="android-17.0.0_r2"/>
   
