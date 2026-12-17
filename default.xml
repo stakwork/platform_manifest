@@ -999,11 +999,11 @@
   <project name="platform_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" remote="grapheneos" revision="15cd49cc3c6ee83329b4f76ac5b261f201eaf7bc" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000"/>
   <project name="platform_packages_apps_Gallery2" path="packages/apps/Gallery2" remote="grapheneos" revision="f5518d09c6e6953eaba6d0c7c23d5a2d766b6525" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_GmsCompat" path="packages/apps/GmsCompat" remote="grapheneos" revision="1e9a6448477e0b2ec4462fe3f96138bb4d94a85c" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
-  <project name="platform_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="grapheneos" revision="e3be6e904c587478030223d378af71462b85306b" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
+  <project name="platform_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="stakwork" revision="d649ad7c5886cfce5951e00d13f1d05f9777c348" upstream="refs/heads/17-qpr2" dest-branch="refs/heads/17-qpr2" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
   <project name="platform_packages_apps_LogViewer" path="packages/apps/LogViewer" remote="grapheneos" revision="75333e999c96d79c5b679660cd7547628d95af4d" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_NetworkLocation" path="packages/apps/NetworkLocation" remote="grapheneos" revision="894f4083b3b28b132e323bc6121479313b7ab35f" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_Seedvault" path="packages/apps/Seedvault" remote="grapheneos" revision="ab8bf964439d42e1dcb3fd0179158cbc25681969" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000"/>
-  <project name="platform_packages_apps_Settings" path="packages/apps/Settings" remote="stakwork" revision="refs/tags/2026121000" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
+  <project name="platform_packages_apps_Settings" path="packages/apps/Settings" remote="stakwork" revision="21cc9db0fdf199e24890dbc775073b43dc6e566d" upstream="refs/heads/17" dest-branch="refs/heads/17" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
   <project name="platform_packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence" remote="grapheneos" revision="fcff692171eb83665e9f39d415453bc6797b5b1b" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
   <project name="platform_packages_apps_SetupWizard2" path="packages/apps/SetupWizard2" remote="grapheneos" revision="3982cfc3536620c17b2ec5c3494af0fb2a58a633" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000"/>
   <project name="platform_packages_apps_StorageManager" path="packages/apps/StorageManager" remote="grapheneos" revision="ce4182a05c82fd00443b5cb2f0b57229e9aee7ee" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk-fs"/>
@@ -1039,7 +1039,7 @@
   <project name="platform_system_extras" path="system/extras" remote="grapheneos" revision="0c176421fbe712ee465e8f674525eb9cf052b462" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_logging" path="system/logging" remote="grapheneos" revision="99e9c1d195cd31ab57b19a171956250d4ff0fd1b" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_netd" path="system/netd" remote="grapheneos" revision="5102d8cffec18650a620fd324ba1996ba0ca491c" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
-  <project name="platform_system_sepolicy" path="system/sepolicy" remote="stakwork" revision="refs/tags/2026121000" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
+  <project name="platform_system_sepolicy" path="system/sepolicy" remote="stakwork" revision="23c967cb511e89654a864ae31677c903787a41d4" upstream="refs/heads/17" dest-branch="refs/heads/17" groups="pdk"/>
   <project name="platform_system_timezone" path="system/timezone" remote="grapheneos" revision="cfb684983e7b25a02f010571f9525dfd7134baf4" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_tools_aidl" path="system/tools/aidl" remote="grapheneos" revision="29851c32c80c92d9aa3285fbde04e927749230b7" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
   <project name="platform_system_update_engine" path="system/update_engine" remote="grapheneos" revision="add1da47c5d14686d90a5576382ddfaf54289c40" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" groups="pdk"/>
@@ -1084,7 +1084,7 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk"/>
   </project>
   <project name="vendor_state" path="vendor/state" remote="grapheneos" revision="79d8e7c5a548aaa6589332462a1b8722da2f85ea" upstream="refs/tags/2026121000" dest-branch="refs/tags/2026121000" clone-depth="1"/>
-  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="2849ba81821101d0be5a5ecceb922cb88fa59308" upstream="refs/heads/17"/>
+  <project name="vendor_peel" path="vendor/peel" remote="stakwork" revision="529a9428871e37b549957d4d78fc9981e7c7e45d" upstream="refs/heads/17"/>
   
   <superproject name="platform/superproject" revision="android-17.0.0_r2"/>
   
