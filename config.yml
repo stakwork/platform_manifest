@@ -170,18 +170,21 @@ forked_aosp_repos:
     - platform/external/avb
     - platform/external/cldr
     - platform/external/conscrypt
+    - platform/external/exfatprogs
     - platform/external/icu
     - platform/external/libgav1
     - platform/external/libpng
     - platform/external/protobuf
     - platform/external/rust/android-crates-io
     - platform/external/selinux
+    - platform/external/wpa_supplicant_8
     - platform/frameworks/av
     - platform/frameworks/libs/systemui
     - platform/frameworks/native
     - platform/frameworks/opt/net/wifi
     - platform/frameworks/opt/telephony
     - platform/hardware/interfaces
+    - platform/hardware/qcom/wlan
     - platform/libcore
     - platform/packages/apps/Calendar
     - platform/packages/apps/CellBroadcastReceiver
